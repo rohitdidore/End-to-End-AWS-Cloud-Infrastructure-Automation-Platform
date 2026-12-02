@@ -169,3 +169,39 @@ This endpoint retrieves actual user records from the private RDS MySQL database.
 
 
 
+
+
+\## AWS Architecture Diagram
+
+
+
+```mermaid
+
+flowchart TD
+
+&#x20;   U\[User / Browser] --> IG\[Internet]
+
+&#x20;   IG --> EC2\[EC2 - Public Subnet]
+
+&#x20;   EC2 --> NG\[Nginx]
+
+&#x20;   NG --> NODE\[Node.js Application]
+
+&#x20;   NODE --> RDS\[(Private RDS MySQL)]
+
+
+
+&#x20;   S3\[Amazon S3] -->|Object Created Event| L\[AWS Lambda]
+
+&#x20;   L --> DDB\[(Amazon DynamoDB)]
+
+
+
+&#x20;   EC2 --- VPC\[AWS VPC]
+
+&#x20;   RDS --- VPC
+
+```
+
+
+
