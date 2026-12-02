@@ -139,5 +139,33 @@ The project uses two independent AWS workflows.
 
 
 
+\## Project Screenshots
+
+
+
+\### Application Health Check
+
+
+
+This endpoint verifies the application and database connectivity.
+
+
+
+!\[Application Health Check](screenshots/health-check.png)
+
+
+
+\### RDS MySQL Database Integration
+
+
+
+This endpoint retrieves actual user records from the private RDS MySQL database.
+
+
+
+!\[RDS MySQL Users](screenshots/rds-users.png)
+
+
+
 
 
