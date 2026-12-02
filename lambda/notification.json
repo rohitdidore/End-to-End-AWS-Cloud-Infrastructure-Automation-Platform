@@ -1,0 +1,10 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "S3ToDynamoDBTrigger",
+      "LambdaFunctionArn": "arn:aws:lambda:ap-south-1:285861554098:function:S3ToDynamoDBLambda",
+      "Events": ["s3:ObjectCreated:*"]
+    }
+  ]
+}
+

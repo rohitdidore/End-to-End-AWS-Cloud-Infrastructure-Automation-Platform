@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+.aws/
+.ssh/
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+values.json
+key.json
+dynamo-key.json

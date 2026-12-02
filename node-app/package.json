@@ -1,0 +1,14 @@
+{
+  "name": "aws-cloud-devops-project",
+  "version": "1.0.0",
+  "description": "AWS cloud infrastructure project with EC2, Node.js, RDS MySQL, S3, Lambda and DynamoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
